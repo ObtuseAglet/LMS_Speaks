@@ -29,7 +29,7 @@
   "homepage": "https://github.com/ObtuseAglet/LMS_Speaks#readme",
   "dependencies": {
     "@lmstudio/sdk": "^1.5.0",
-    "express": "^4.21.2"
+    "express": "^4.22.2"
   },
   "devDependencies": {
     "@types/express": "^5.0.6",
